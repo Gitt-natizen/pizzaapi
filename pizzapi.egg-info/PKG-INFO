@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: pizzapi
+Version: 0.1.0
+Summary: Projet Django Python : pizzas
+Requires-Python: >=3.9
