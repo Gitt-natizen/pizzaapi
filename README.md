@@ -54,7 +54,8 @@ python -m pip install django djangorestframework django-cors-headers
 python manage.py migrate
 python manage.py loaddata pizzas
 python manage.py runserve
-L'API est accessible sur https://github.com/Gitt-natizen/pizzaapi/api/pizzas:8000
+L'API est accessible sur https://github.com/Gitt-natizen:8000/pizzaapi/api/pizzas
+
 
 ## 2. Front-end (client)
 
