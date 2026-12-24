@@ -15,12 +15,13 @@ barre de navigation sombre avec accès direct à l'API JSON.
 pizzaapi/
 │
 ├── manage.py
-└── client/
-    ├── index.html
-    ├── index.mjs
-    ├── pizza.html
-    └── pizza.mjs
-
+└── client/  
+│    │
+│    ├── index.html
+│    ├── index.mjs
+│    │
+│    ├── pizza.html
+│    └── pizza.mjs
 │
 ├── pizzaapi/
 │   ├── __init__.py
